@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Video Fullscreen Autoplay</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: black;
+      overflow: hidden;
+    }
+    iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      pointer-events: none; /* supaya user nggak bisa klik pause */
+    }
+  </style>
+</head>
+<body>
+  <iframe 
+    src="https://www.youtube.com/embed/pl8ZDtM_eAA?autoplay=1&mute=1&controls=0&showinfo=0&modestbranding=1&loop=1&playlist=pl8ZDtM_eAA&rel=0" 
+    allow="autoplay; fullscreen">
+  </iframe>
+</body>
+</html>
